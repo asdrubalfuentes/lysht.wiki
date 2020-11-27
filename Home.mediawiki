@@ -1,6 +1,7 @@
 DISEÑO DE CONTROLADOR DE TIEMPO PARA DUCHAS
 Este sistema consiste en el controlador del tiempo para ducharse, basado en Arduino el tiempo empieza a correr cuando la temperatura alcanza un valor de 30° centígrados y tiene la finalidad de Evitar los gastos excesivos de Gas y Agua con el fin de educar a la familia en el uso racional de los recursos.
 Está conformado por una válvula, un sensor de temperatura, circuito de control (Arduino) fuente de alimentación y un circuito electrónico acondicionador de señal de entradas y salidas, también un botón capacitivo y una carcasa antihumedad.
+
 El desarrollo del prototipo de la válvula temporizada electrónica tardaría en su diseño 1 mes, luego vendrá su fabricación y finalmente una marcha blanca para su prueba.
 El presupuesto consiste en pagar horas hombres de ingeniería, desarrollo fabricación y montaje.
 Cada equipo Originalmente costará $147.000 pesos son 3 equipos y además de estos se desarrollará un sistema que pueda vigilar el funcionamiento de este al cual se llama central y estará conectado a un computador. El costo de esta central será de $235.000, Estos equipos vendrán con una batería recargable que puede ser recargada una vez a la semana. Y Habrá suficientes baterías y su cargador para que se puedan cambiar rápidamente. Estos accesorios tendrán un costo adicional de $45.000 pesos.
